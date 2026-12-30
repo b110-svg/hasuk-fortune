@@ -1,0 +1,1 @@
+# hasuk-fortune
